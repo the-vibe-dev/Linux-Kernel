@@ -8,23 +8,21 @@
   <img src="https://img.shields.io/badge/Accepted%20Mainline%20Fixes-4-0A66C2?style=for-the-badge" alt="4 accepted mainline security fixes" />
   <img src="https://img.shields.io/badge/Authored%20Patches-2-2EA44F?style=for-the-badge" alt="2 authored patches" />
   <img src="https://img.shields.io/badge/Reported--by%20Fixes-2-6F42C1?style=for-the-badge" alt="2 Reported-by fixes" />
-  <img src="https://img.shields.io/badge/Verified%20Stable%20Backports-18-F59E0B?style=for-the-badge" alt="18 verified stable backports: fourteen SCTP and four KSMBD ACL fixes" />
+  <img src="https://img.shields.io/badge/Verified%20Stable%20Backports-18-F59E0B?style=for-the-badge" alt="18 verified stable backports" />
 </p>
 
 I'm **Charles Vosburgh** / **[`the-vibe-dev`](https://github.com/the-vibe-dev)**. My Linux kernel work focuses on protocol validation, filesystem permissions, and SMB security boundaries.
 
 This portfolio brings together my accepted upstream patches and reported findings, with technical write-ups and links to mainline commits and stable backports. My wider vulnerability research is in [`CVE-GHSA`](https://github.com/the-vibe-dev/CVE-GHSA).
 
-## Current contribution snapshot
 
-| My upstream contributions | Count |
-|---|---:|
-| Accepted mainline security fixes | **4** |
-| Patches I authored and signed off | **2** |
-| Fixes crediting me as reporter | **2** |
-| Verified stable-tree backports | **18** |
-| Subsystems represented | **2** |
-| Public CVEs mapped to accepted fixes | **3** |
+<!-- public-research:begin -->
+**59 distinct public cases · 54 CVEs · 18 repository GHSAs · 4 accepted Linux mainline fixes.**
+
+Linux credit: 2 authored patches, 2 Reported-by fixes, 18 verified stable backports. CVE/GHSA aliases share a case rather than adding to the case count.
+
+Public evidence checked 2026-11-14. [Case inventory and source/role metadata](https://github.com/the-vibe-dev/CVE-GHSA/blob/main/data/public-research.json). Additional unassigned upstream reports remain separate.
+<!-- public-research:end -->
 
 Seven stable backports carry my SCTP Adaptation Indication fix, seven carry the SCTP inqueue fix, and four carry the KSMBD inherited-ACL fix. My accepted work includes **CVE-2026-80717**, **CVE-2026-99128**, and **CVE-2026-93786**. Release mappings were refreshed November 2, 2026.
 

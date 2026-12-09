@@ -17,11 +17,11 @@ This portfolio brings together my accepted upstream patches and reported finding
 
 
 <!-- public-research:begin -->
-**59 distinct public cases · 54 CVEs · 18 repository GHSAs · 4 accepted Linux mainline fixes.**
+**66 distinct public cases · 59 CVEs · 20 repository GHSAs · 4 accepted Linux mainline fixes.**
 
 Linux credit: 2 authored patches, 2 Reported-by fixes, 18 verified stable backports. CVE/GHSA aliases share a case rather than adding to the case count.
 
-Public evidence checked 2026-11-14. [Case inventory and source/role metadata](https://github.com/the-vibe-dev/CVE-GHSA/blob/main/data/public-research.json). Additional unassigned upstream reports remain separate.
+Public evidence checked 2026-12-08. [Case inventory and source/role metadata](https://github.com/the-vibe-dev/CVE-GHSA/blob/main/data/public-research.json). Additional unassigned upstream reports remain separate.
 <!-- public-research:end -->
 
 Seven stable backports carry my SCTP Adaptation Indication fix, seven carry the SCTP inqueue fix, and four carry the KSMBD inherited-ACL fix. My accepted work includes **CVE-2026-80717**, **CVE-2026-99128**, and **CVE-2026-93786**. Release mappings were refreshed November 2, 2026.
